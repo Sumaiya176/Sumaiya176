@@ -60,7 +60,7 @@ I'm a passionate **Full-Stack Developer** with over 1.5 years of professional ex
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 ---
-
+<!--
 ### 📊 GitHub Stats
 
 <div align="center">
@@ -71,6 +71,8 @@ I'm a passionate **Full-Stack Developer** with over 1.5 years of professional ex
 </div>
 
 ---
+
+-->
 
 <!-- Footer Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:6EE7B7&height=100&section=footer" width="100%"/>
